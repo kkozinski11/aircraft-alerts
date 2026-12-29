@@ -187,3 +187,4 @@ time_utc,hex,callsign,reg,type,alt_ft,dist_nm,military,reason
 2026-12-17T00:32:44+00:00,ae6359,G72481,22-72481,EC45,9075,34.5,True,Military helicopter
 2026-12-17T18:41:45+00:00,ae63e0,ASPEN10,64-13270,T38,ground,36.4,True,USAF · USAF
 2026-12-29T00:40:31+00:00,ae6359,G72481,22-72481,EC45,ground,16.6,True,Military helicopter
+2026-12-29T22:08:50+00:00,ae6a2c,G21122,20-21122,H60,10650,24.3,True,Military helicopter
